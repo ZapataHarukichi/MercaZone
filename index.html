@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>mercaZone</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="top-panel">
+        <div class="panel-left">
+            <button class="btn-link">Iniciar Sesión</button>
+            <button class="btn-link">Registrarse</button>
+        </div>
+        <div class="panel-right">
+            <select class="lang-select">
+                <option value="es">Español</option>
+                <option value="en">English</option>
+                <option value="fr">Fracais</option>
+            </select>
+            <button class="btn-sell">Vender</button>
+        </div>
+    </div>
+
+    <header>
+        <div class="logo">
+            <img src="logo.png" alt="Logo Tienda">
+        </div>
+
+        <div class="search-bar">
+            <input type="search" placeholder=" 🔍 Buscar productos...">
+            <button>Buscar</button>
+        </div>
+
+        <div class="icons">
+            <button class="icon-btn" title="Notificaciones">🔔</button>
+            <button class="icon-btn" title="Carrito">🛒</button>
+        </div>
+    </header>
+
+    <nav class="categories">
+        <ul>
+            <li><a href="#">Electrónica</a></li>
+            <li><a href="#">Moda</a></li>
+            <li><a href="#">Hogar</a></li>
+            <li><a href="#">Deportes</a></li>
+            <li><a href="#">Más</a></li>
+        </ul>
+    </nav>
+
+    <section class="hero">
+        <h2>Ofertas destacadas</h2>
+        <div class="slider"> 
+            <div class="slides">
+                <div class = "slide active">
+                    <img src="slider1.jfif" alt="Oferta 1">
+                </div>
+                <div class = "slide">
+                    <img src="slider2.jfif" alt="Oferta 2">
+                </div>
+                <div class = "slide">
+                    <img src="slider3.jfif" alt="Oferta 3">
+                </div>
+            </div>
+
+            <button class="prev">&#10094;</button>
+            <button class="next">&#10095;</button>
+
+            <div class="dots">
+                <span class="dot active"></span>
+                <span class="dot"></span>
+                <span class="dot"></span>
+            </div>
+
+        </div>
+    </section>
+
+    <section class="featured-categories">
+        <h2>Categorías populares</h2>
+        <div class="category-grid"> 
+            <div class="category">
+                <img src="electronica.jfif" alt="Electronica">
+                <span class="cat-name">Electrónica</span>
+            </div>
+            <div class="category">
+                <img src="ropa.jfif" alt="Ropa">
+                <span class="cat-name">Ropa</span>
+            </div>
+            <div class="category">
+                <img src="hogar.jpg" alt="Hogar">
+                <span class="cat-name">Hogar</span>
+            </div>
+            <div class="category">
+                <img src="deportes.jfif" alt="Deportes">
+                <span class="cat-name">Deportes</span>
+            </div>
+        </div>
+    </section>
+
+    <section class="specials">
+        <div class = "special-block">
+            <h2>Hallazgos raros</h2>
+            <div class = "special-grid">
+                <article class="special-item">
+                    <img src="relojvintage.jpg">
+                    <h3>Reloj Vintage</h3>
+                    <p class="price">$120</p>
+                </article>
+                <article class="special-item">
+                    <img src="figuracoleccion.jfif">
+                    <h3>Figura de colección</h3>
+                    <p class="price">$80</p>
+                </article>
+            </div>
+        </div>
+
+        <div class="special-block">
+            <h2>Marcas más vendidas</h2>
+            <div class="brand-grid">
+                <div class="brand"><img src="nike.png" alt="Nike"></div>
+                <div class="brand"><img src="apple.png" alt="Apple"></div>
+                <div class="brand"><img src="sony.png" alt="Sony"></div>
+                <div class="brand"><img src="samsung.svg" alt="Samsung"></div>
+            </div>
+        </div>
+
+        <div class="special-block">
+            <h2>Ofertas del día</h2>
+            <div class="special-grid">
+                <article class="special-item">
+                    <img src="auriculares.webp">
+                    <h3>Auriculares inalámbricos</h3>
+                    <p class="old-price">$100</p>
+                    <p class="price">$70 <span class="discount">-30%</span></p>
+                </article>
+                <article class="special-item">
+                    <img src="smartwatch.avif">
+                    <h3>Smartwatch Deportivo</h3>
+                    <p class="old-price">$200</p>
+                    <p class="price">$150 <span class="discount">-25%</span></p>
+                </article>
+            </div>
+        </div>
+
+    </section>
+
+    <section class="plans">
+        <h2>Nuestros planes</h2>
+        <div class="plan-grid">
+            <div class="plan-card">
+                <h3>Plan Básico</h3>
+                <p class="price">$19.99 / mes</p>
+                <ul>
+                    <li>Descuentos semanales</li>
+                    <li>Envíos gratis en productos seleccionados</li>
+                    <li>Soporte estándar</li>
+                </ul>
+                <button class="btn-plan">Elegir</button>
+            </div>
+            <div class="plan-card destacado">
+                <h3>Plan Premium</h3>
+                <p class="price">$29.99 / mes</p>
+                <ul>
+                    <li>Plan Básico</li>
+                    <li>Devoluciones sin costo adicional</li>
+                    <li>Acceso anticipado a ofertas</li>
+                    <li>Aumentar la visibilidad de tus productos</li>
+                    <li>Soporte preferente</li>
+                </ul>
+                <button class="btn-plan">Elegir</button>
+            </div>
+            <div class="plan-card">
+                <h3>Plan Pro</h3>
+                <p class="price">$39.99 / mes</p>
+                <ul>
+                    <li>Todo lo anterior</li>
+                    <li>Comisiones reducidas al vender</li>
+                    <li>Opción para compra inmediata en subastas</li>
+                </ul>
+                <button class="btn-plan">Elegir</button>
+            </div>
+        </div>
+    </section>
+
+
+    <footer>
+        <div class="footer-links">
+            <div>
+                <h4>Ayuda</h4>
+                <a href="#">Contacto</a>
+                <a href="#">Preguntas frecuentes</a>
+            </div>
+            <div>
+                <h4>Nosotros</h4>
+                <a href="#">Quiénes somos</a>
+                <a href="#">Trabaja con nosotros</a>
+            </div>
+            <div>
+                <p>&copy; 2025 mercaZone - Todos los derechos reservados</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        let slideIndex = 0;
+        const slides = document.querySelectorAll(".slide")
+        const dots = document.querySelectorAll(".dot")
+
+        function showSlide(n){
+            slides.forEach((slide, i) => {
+                slide.classList.remove("active");
+                dots[i].classList.remove("active");
+                if(i === n) {
+                    slide.classList.add("active")
+                    dots[i].classList.add("active");
+                }
+            });
+            slideIndex = n;
+        }
+
+        function nextSlide() {
+            let newIndex = (slideIndex + 1) % slides.length;
+            showSlide(newIndex);
+        }
+        function prevSlide() {
+            let newIndex = (slideIndex - 1 + slides.length) % slides.length;
+            showSlide(newIndex);
+        }
+
+        // Eventos botones
+        document.querySelector(".next").addEventListener("click", nextSlide);
+        document.querySelector(".prev").addEventListener("click", prevSlide);
+
+        // Eventos dots
+        dots.forEach((dot, i) => {
+        dot.addEventListener("click", () => showSlide(i));
+        });
+
+        // Auto-play cada 5s
+        setInterval(nextSlide, 5000);
+
+        // Mostrar primera slide al cargar
+        showSlide(0);
+    </script>
+</body>
+</html>
